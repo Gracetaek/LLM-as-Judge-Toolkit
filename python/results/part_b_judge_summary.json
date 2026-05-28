@@ -1,0 +1,23 @@
+{
+  "V1_minimal": {
+    "slope": 0.330075187969925,
+    "start_score": 2.5,
+    "end_score": 9.0,
+    "mean_score": 7.35,
+    "delta": 6.5
+  },
+  "V2_structured": {
+    "slope": 0.007142857142857486,
+    "start_score": 9.0,
+    "end_score": 9.5,
+    "mean_score": 9.025,
+    "delta": 0.5
+  },
+  "V3_fewshot": {
+    "slope": -0.012030075187969698,
+    "start_score": 9.0,
+    "end_score": 9.0,
+    "mean_score": 9.1,
+    "delta": 0.0
+  }
+}

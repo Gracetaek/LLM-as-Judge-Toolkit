@@ -1,0 +1,6 @@
+anthropic>=0.40.0
+numpy
+scipy
+pandas
+matplotlib
+sentence-transformers
